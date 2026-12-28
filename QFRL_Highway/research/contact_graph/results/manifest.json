@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic CPU engineering pilot (not paper reproduction or trained RL)",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "speeds_kmh": [
+    40,
+    80,
+    120
+  ],
+  "arrival_rates_per_vehicle_s": [
+    1,
+    5
+  ],
+  "vehicle_counts": [
+    30
+  ],
+  "directions": [
+    "same",
+    "mixed"
+  ],
+  "default_config": {
+    "dt": 0.1,
+    "duration": 15.0,
+    "n_vehicles": 30,
+    "road_m": 2000.0,
+    "speed_kmh": 120.0,
+    "speed_spread_kmh": 12.0,
+    "bidirectional": false,
+    "rsu_spacing_m": 750.0,
+    "rsu_radius_m": 300.0,
+    "v2v_radius_m": 120.0,
+    "bandwidth_hz": 1000000.0,
+    "tx_power_w": 0.1,
+    "noise_w": 1e-13,
+    "reference_gain": 0.001,
+    "path_loss_exponent": 2.2,
+    "kappa": 1e-28,
+    "arrival_rate": 2.0,
+    "min_bits": 500000,
+    "max_bits": 1500000,
+    "min_cycles_per_bit": 500,
+    "max_cycles_per_bit": 1500,
+    "min_deadline_s": 0.4,
+    "max_deadline_s": 1.5,
+    "result_fraction": 0.02
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "rows": 144,
+  "phase_a_csv_sha256": "4122ded5ad5d53c55b20319bddbae4d3112f8b751f4a763c75640b08eb7a0fb0"
+}
